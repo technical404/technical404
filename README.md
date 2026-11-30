@@ -45,6 +45,12 @@ I care about the overlap: **tooling that automates recon**, and **products that 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=technical404&theme=github_dark" alt="Profile summary and contribution calendar" />
 </div>
 
+### `$ tail -f contributions.log`
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/technical404/technical404/output/snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/technical404/technical404/output/snake.svg" /><img src="https://raw.githubusercontent.com/technical404/technical404/output/snake-dark.svg" alt="Snake animation eating the contribution graph" /></picture>
+</div>
+
 ### `$ ls ~/operations`
 
 <div align="center">
