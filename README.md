@@ -6,7 +6,7 @@
 
 <a href="https://academy.hackthebox.com/"><img src="https://img.shields.io/badge/CRTA-Certified_Red_Team_Analyst-e5484d?style=for-the-badge&logo=hackthebox&logoColor=white" alt="CRTA" /></a> <a href="https://ine.com/"><img src="https://img.shields.io/badge/eJPTv2-INE_Security-c71b3c?style=for-the-badge" alt="eJPTv2" /></a>
 <a href="https://tryhackme.com/r/p/rastogi2198"><img src="https://img.shields.io/badge/TryHackMe-rastogi2198-212c42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a> <a href="https://app.hackthebox.com/users/1555172"><img src="https://img.shields.io/badge/Hack_The_Box-1555172-111927?style=for-the-badge&logo=hackthebox&logoColor=9fef00" alt="Hack The Box" /></a>
-<a href="https://www.linkedin.com/in/thepriyankrastogi"><img src="https://img.shields.io/badge/LinkedIn-thepriyankrastogi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:rastogi2198@gmail.com"><img src="https://img.shields.io/badge/Email-rastogi2198@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/technical404/Portfolio"><img src="https://img.shields.io/badge/Portfolio-web-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/thepriyankrastogi"><img src="https://img.shields.io/badge/LinkedIn-thepriyankrastogi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:rastogi2198@gmail.com"><img src="https://img.shields.io/badge/Email-rastogi2198@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -76,7 +76,7 @@ Writeups from labs and live targets — the reasoning, the payloads, and the les
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/rastogi2198@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rastogi2198@gmail.com) [![LinkedIn](https://img.shields.io/badge/in%2Fthepriyankrastogi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thepriyankrastogi) [![TryHackMe](https://img.shields.io/badge/TryHackMe-rastogi2198-212c42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/r/p/rastogi2198) [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-1555172-111927?style=flat-square&logo=hackthebox&logoColor=9fef00)](https://app.hackthebox.com/users/1555172) [![Profile views](https://komarev.com/ghpvc/?username=technical404&label=profile%20views&color=e5484d&style=flat-square)](https://github.com/technical404)
+[![Email](https://img.shields.io/badge/rastogi2198@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rastogi2198@gmail.com) [![LinkedIn](https://img.shields.io/badge/in%2Fthepriyankrastogi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thepriyankrastogi) [![TryHackMe](https://img.shields.io/badge/TryHackMe-rastogi2198-212c42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/r/p/rastogi2198) [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-1555172-111927?style=flat-square&logo=hackthebox&logoColor=9fef00)](https://app.hackthebox.com/users/1555172) [![Portfolio](https://img.shields.io/badge/Portfolio-web-58a6ff?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/technical404/Portfolio) [![Profile views](https://komarev.com/ghpvc/?username=technical404&label=profile%20views&color=e5484d&style=flat-square)](https://github.com/technical404)
 
 </div>
 
