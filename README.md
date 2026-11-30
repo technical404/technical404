@@ -55,13 +55,16 @@ I care about the overlap: **tooling that automates recon**, and **products that 
 
 </div>
 
-| Project | What it does |
-| :--- | :--- |
-| [**DomainRecon**](https://github.com/technical404/DomainRecon) | Automated domain reconnaissance — subdomains, DNS, surface mapping |
-| [**LeadMapper**](https://github.com/technical404/LeadMapper) | Google Maps scraper that pulls full business details, hours and reviews |
-| [**Seo-Eval**](https://github.com/technical404/Seo-Eval) | Multi-sheet site audit across 10 dimensions with a 100-point score |
-| [**PartySprout**](https://github.com/technical404/PartySprout) | Children's party entertainment directory — TypeScript, end to end |
-| [**Personal-Office-Portal-SMM**](https://github.com/technical404/Personal-Office-Portal-SMM) | Browser-based social media manager dashboard, attendance to reporting |
+| Project | Stack | What it does |
+| :--- | :--- | :--- |
+| [**DomainRecon**](https://github.com/technical404/DomainRecon) | Shell | Automated domain reconnaissance — subdomains, DNS, surface mapping |
+| [**LeadMapper**](https://github.com/technical404/LeadMapper) | Python | Google Maps scraper that pulls full business details, hours and reviews |
+| [**Seo-Eval**](https://github.com/technical404/Seo-Eval) | Python | Multi-sheet site audit across 10 dimensions with a 100-point score |
+| [**Social-Media-Automation**](https://github.com/technical404/Social-Media-Automation) | TypeScript · Python | Offline-first SocialAI Studio — OAuth publishing to 7 platforms, DPAPI-encrypted tokens |
+| [**PartySprout**](https://github.com/technical404/PartySprout) | TypeScript | Children's party entertainment directory — business, leads, bookings |
+| [**Personal-Office-Portal-SMM**](https://github.com/technical404/Personal-Office-Portal-SMM) | HTML | Browser-based social media manager dashboard, attendance to reporting |
+| [**cate-ice-cream**](https://github.com/technical404/cate-ice-cream) | PHP · WordPress | catericecream.com — custom theme and plugin, Contact Form 7 → Google Sheets leads |
+| [**WordPress-Leads-Into-Espo-Crm**](https://github.com/technical404/WordPress-Leads-Into-Espo-Crm) | PHP · WordPress | Contact Form 7 → EspoCRM Leads, live push plus idempotent historical backfill |
 
 ### `$ cat field-notes.md`
 
